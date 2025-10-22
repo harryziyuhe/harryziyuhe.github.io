@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website for a PhD candidate showcasing research, publications, teaching, and projects.">
+  <title>Harry He | PhD Candidate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+  <body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1 class="site-title">Harry He</h1>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+        <ul id="navigation">
+          <li><a href="#profile">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="profile" class="section">
+      <div class="container profile">
+        <div class="profile-media">
+          <img src="headshot.jpeg" alt="headshot">
+          <ul class="key-links">
+            <li><a href="#">Google Scholar</a></li>
+            <li><a href="#">SSRN</a></li>
+            <li><a href="#">Twitter</a></li>
+          </ul>
+        </div>
+        <div class="profile-text">
+          <h2>About</h2>
+          <p class="lead">
+            I am a Ph.D. candidate in Political Science at the University of California, San Diego, where my research bridges political economy and quantitative finance. My work examines how firms strategically engage in political markets, with a focus on corporate campaign contributions and their implications for both politics and financial markets.
+          </p>
+          <p>
+            Beyond my academic research, I build quantitative models and software tools that connect social science inference with financial prediction. My recent collaborations include developing R packages for regularized optimization (<em>capnet</em>) and time-series factor modeling (<em>Expected Returns</em>), both designed for research and applied investment contexts.
+          </p>
+          <div class="contact-highlight">
+            <span>CV: <a href="#">Download PDF</a></span>
+          </div>
+          <div class="profile-columns">
+            <div>
+              <h3>Research Interests</h3>
+              <ul class="profile-list">
+                <li>Computational Social Science</li>
+                <li>Money in Politics; Corporate Campaign Contribution</li>
+                <li>Text as Data</li>
+                <li>Quantiative Finance</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Education</h3>
+              <div class="edu-list">
+                <div class="edu-item">
+                  <span class="edu-icon" aria-hidden="true">🎓</span>
+                  <div>
+                    <p class="edu-degree"><strong>Ph.D Political Science</strong> · 2027 (expected)</p>
+                    <p class="edu-school">University of California, San Diego</p>
+                  </div>
+                </div>
+                <div class="edu-item">
+                  <span class="edu-icon" aria-hidden="true">🎓</span>
+                  <div>
+                    <p class="edu-degree"><strong>M.S. Computer Science &amp; Engineering</strong> · 2026 (expected)</p>
+                    <p class="edu-school">University of California, San Diego</p>
+                  </div>
+                </div>
+                <div class="edu-item">
+                  <span class="edu-icon" aria-hidden="true">🎓</span>
+                  <div>
+                    <p class="edu-degree"><strong>B.S. Asian Studies</strong> · 2021</p>
+                    <p class="edu-school">Georgetown University</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="section">
+      <div class="container">
+        <h2>Working Papers</h2>
+        <div class="working-papers">
+          <ul class="document-list">
+            <li>
+              <strong>“Why Firms Give: Strategic Heterogeneity in Corporate Political Behavior”</strong> 
+            </li>
+            <li>
+              <strong>“Pricing Gubernatorial Election Uncertainty”</strong> &mdash; leverage option pricing models to estimate the market's assessment of political uncertainty in the United States
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-list">
+          <a class="project-card" href="https://github.com/harryziyuhe/capnet" target="_blank" rel="noopener noreferrer">
+            <div class="project-content">
+              <h3>capnet</h3>
+              <p>Developed in collaboration with Petri Fast and Hull Tactical Asset Allocation (HTAA), <em>capnet</em> is an R package that extends the elastic net framework with customizable per-feature contribution penalties. This approach enhances model performance when predictors exhibit large variances. A version of this package is deployed in HTAA’s medium-frequency market-timing model. The package also includes walk-forward fitting and evaluation utilities for seamless integration with time-series workflows.</p>
+            </div>
+          </a>
+          <a class="project-card" href="https://github.com/JustinMShea/ExpectedReturns" target="_blank" rel="noopener noreferrer">
+            <div class="project-content">
+              <h3>Expected Returns</h3>
+              <p>Created in collaboration with Justin Shea and Brian Peterson, <em>Expected Returns</em> is an R package for factor analysis and time-series machine learning. It provides tools for generating predictive factors and performing robust time-series cross-validation. The package can operate as a standalone toolkit or integrate smoothly with the <em>mlr3</em> ecosystem for extended modeling and benchmarking capabilities.</p>
+            </div>
+          </a>
+          <a class="project-card" href="https://github.com/harryziyuhe/wechat_scraping" target="_blank" rel="noopener noreferrer">
+            <div class="project-content">
+              <h3>WeChat Official Account Scraper</h3>
+              <p>A semi-automated data collection pipeline built to extract text and metadata from WeChat Official Account publications. The scraper supports dynamic content retrieval and structured export for text analysis applications.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching" class="section">
+      <div class="container">
+        <h2>Teaching</h2>
+        <div class="teaching-list">
+          <article>
+            <div class="teaching-content">
+              <h3>Introduction to Comparative Politics (Teaching Assistant)</h3>
+              <p>Lower-level undergraduate course. Led weekly discussion sections and office hours.</p>
+            </div>
+          </article>
+          <article>
+            <div class="teaching-content">
+              <h3>Text as Data (Teaching Assistant)</h3>
+              <p>Upper-level undergraduate course covering text analysis theories and applications.</p>
+            </div>
+          </article>
+          <article>
+            <div class="teaching-content">
+              <h3>Machine Learning for Social Science (Teaching Assistant)</h3>
+              <p>Upper-level undergraduate and graduate course covering applied machine learning techniques for solving social science problems. Supported 50+ students with weekly coding assessments and projects.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact">
+        <h2>Contact</h2>
+        <p>
+          Department of Political Science<br>
+          University of California, San Diego<br>
+          La Jolla, CA 92093
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span data-js="year"></span> Harry He</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
