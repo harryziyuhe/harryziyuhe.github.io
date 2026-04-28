@@ -1,8 +1,10 @@
 const navToggle = document.querySelector('.nav-toggle');
 const navList = document.querySelector('.site-nav ul');
 const navLinks = document.querySelectorAll('.site-nav a');
-const sections = [...document.querySelectorAll('main section')];
+const sections = [...document.querySelectorAll('main > section[id]')];
 const footerYear = document.querySelector('[data-js="year"]');
+const abstractToggles = document.querySelectorAll('.abstract-toggle');
+const placeholderPaperLinks = document.querySelectorAll('.paper-title[href="#"], .publication-link[href="#"]');
 
 const setActiveLink = (id) => {
   navLinks.forEach((link) => {
@@ -28,7 +30,7 @@ const observer = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
-        setActiveLink(entry.target.id);
+        setActiveLink(entry.target.dataset.navTarget || entry.target.id);
       }
     });
   },
@@ -43,3 +45,23 @@ sections.forEach((section) => observer.observe(section));
 if (footerYear) {
   footerYear.textContent = new Date().getFullYear();
 }
+
+abstractToggles.forEach((toggle) => {
+  toggle.addEventListener('click', () => {
+    const abstract = document.getElementById(toggle.getAttribute('aria-controls'));
+
+    if (!abstract) {
+      return;
+    }
+
+    const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!isExpanded));
+    abstract.hidden = isExpanded;
+  });
+});
+
+placeholderPaperLinks.forEach((link) => {
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+  });
+});

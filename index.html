@@ -7,14 +7,14 @@
   <title>Harry He | PhD Candidate</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
   <body>
   <header class="site-header">
     <div class="container header-content">
       <div>
-        <h1 class="site-title">Harry He</h1>
+        <h1 class="site-title">Harry Ziyu He</h1>
       </div>
       <nav class="site-nav" aria-label="Primary">
         <button class="nav-toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
@@ -33,12 +33,18 @@
     <section id="profile" class="section">
       <div class="container profile">
         <div class="profile-media">
-          <img src="headshot.jpeg" alt="headshot">
-          <ul class="key-links">
-            <li><a href="#">Google Scholar</a></li>
-            <li><a href="#">SSRN</a></li>
-            <li><a href="#">Twitter</a></li>
-          </ul>
+          <img src="headshot.jpeg" alt="Headshot of Harry He">
+          <div class="key-links" aria-label="Profile links">
+            <a class="key-link" href="https://github.com/harryziyuhe" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <img src="GitHub_Invertocat_Black_Clearspace.png" alt="GitHub logo">
+            </a>
+            <a class="key-link" href="https://scholar.google.com/citations?user=fYkaOA0AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
+              <img src="google_scholar.png" alt="Google Scholar logo">
+            </a>
+            <a class="key-link" href="https://linkedin.com/in/harryziyuhe/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <img src="linked.png" alt="LinkedIn logo">
+            </a>
+          </div>
         </div>
         <div class="profile-text">
           <h2>About</h2>
@@ -55,10 +61,10 @@
             <div>
               <h3>Research Interests</h3>
               <ul class="profile-list">
-                <li>Computational Social Science</li>
-                <li>Money in Politics; Corporate Campaign Contribution</li>
+                <li>Money in Politics</li>
+                <li>Corporate Campaign Contributions</li>
+                <li>Quantitative Finance</li>
                 <li>Text as Data</li>
-                <li>Quantiative Finance</li>
               </ul>
             </div>
             <div>
@@ -74,7 +80,7 @@
                 <div class="edu-item">
                   <span class="edu-icon" aria-hidden="true">🎓</span>
                   <div>
-                    <p class="edu-degree"><strong>M.S. Computer Science &amp; Engineering</strong> · 2026 (expected)</p>
+                    <p class="edu-degree"><strong>M.S. Computer Science &amp; Engineering</strong> · 2026</p>
                     <p class="edu-school">University of California, San Diego</p>
                   </div>
                 </div>
@@ -92,18 +98,56 @@
       </div>
     </section>
 
-    <section id="research" class="section">
+    <section id="research" class="section research-section" aria-labelledby="publications-heading" data-nav-target="research">
       <div class="container">
-        <h2>Working Papers</h2>
-        <div class="working-papers">
-          <ul class="document-list">
-            <li>
-              <strong>“Why Firms Give: Strategic Heterogeneity in Corporate Political Behavior”</strong> 
-            </li>
-            <li>
-              <strong>“Pricing Gubernatorial Election Uncertainty”</strong> &mdash; leverage option pricing models to estimate the market's assessment of political uncertainty in the United States
-            </li>
-          </ul>
+        <h2 id="publications-heading">Publications</h2>
+        <div class="paper-list">
+          <article class="paper publication">
+            <p class="paper-citation">
+              Abel Brodeur, Derek Mikola, Nikolai Cook, Hary He, et al. (2026). <cite><a class="publication-link" href="https://www.nature.com/articles/s41586-026-10251-x" aria-label="Reproducibility and Robustness of Economics and Political
+Science Research">“Reproducibility and Robustness of Economics and Political
+Science Research.”</a></cite> <em>Nature</em> 652(8108): 151-156.
+            </p>
+            <button class="abstract-toggle" type="button" aria-expanded="false" aria-controls="abstract-sample-publication">
+              Abstract
+            </button>
+            <div class="paper-abstract" id="abstract-sample-publication" hidden>
+              <p>Science aspires to be cumulative. Reproducibility efforts strengthen science by testing the reliability of published findings, promoting self-correction, and informing policy-making. Computational reproductions, whereby independent researchers reproduce the results of published studies, are an essential diagnostic tool. Such efforts should have greater visibility. However, little social science reproduction and robustness has been conducted at scale. Here we reproduced original analyses and conducted robustness checks of 110 articles that were published in leading economics and political science journals with mandatory data and code sharing policies. We found that more than 85% of published claims were computationally reproducible. In robustness checks, our reanalyses showed that 72% of statistically significant estimates remain significant and in the same direction, and the median reproduced effect size is nearly the same as the originally published effect size (that is, 99% of the published effect size). Additionally, 6 independent research teams examined 12 pre-specified hypotheses about determinants of robustness. Research teams with more experience found lower levels of robustness, and robustness did not correlate with author characteristics or data availability.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="working-papers" class="section research-section" aria-labelledby="working-papers-heading" data-nav-target="research">
+      <div class="container">
+        <h2 id="working-papers-heading">Working Papers</h2>
+        <div class="paper-list">
+          <article class="paper">
+            <p class="working-paper-title">
+              <cite><a class="paper-title" href="https://drive.google.com/file/d/1YXee4E9commsc79QfyqdCUFBhBRmE7xd/view?usp=sharing" aria-label="Why Firms Give: Strategic Heterogeneity in Corporate Political Behavior">Why Firms Give: Strategic Heterogeneity in Corporate Political Behavior</a></cite>
+            </p>
+            <p class="paper-authors">Harry He</p>
+            <button class="abstract-toggle" type="button" aria-expanded="false" aria-controls="abstract-why-firms">
+              Abstract
+            </button>
+            <div class="paper-abstract" id="abstract-why-firms" hidden>
+              <p>Abstract forthcoming.</p>
+            </div>
+          </article>
+
+          <article class="paper">
+            <p class="working-paper-title">
+              <cite><a class="paper-title" href="https://drive.google.com/file/d/1KVffbqDBPFrQ_iMgGPZFyTx87GVupFhC/view?usp=sharing" aria-label="capnet: Contribution-Capped Regularization for Elastic Net Models in R">capnet: Contribution-Capped Regularization for Elastic Net Models in R</a></cite>
+            </p>
+            <p class="paper-authors">Harry He, Petri Fast</p>
+            <button class="abstract-toggle" type="button" aria-expanded="false" aria-controls="abstract-pricing-gubernatorial">
+              Abstract
+            </button>
+            <div class="paper-abstract" id="abstract-pricing-gubernatorial" hidden>
+              <p>This paper introduces capnet, an R package implementing contribution-capped regularization, a new penalization and constraint framework for generalized linear regression models. capnet extends elastic net by imposing feature-specific caps on coefficient contributions, enabling structured shrinkage, easy interpretability, and explicit control of feature influence. The method is motivated by applications in quantitative finance, risk management, and high-dimensional prediction tasks where no existing package provides comparable constraint functionality. We present the statistical formulation, optimization algorithm, software architecture, and empirical performance through simulation and real-world case studies.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
