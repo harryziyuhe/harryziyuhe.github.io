@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
   <body>
   <header class="site-header">
@@ -33,16 +33,16 @@
     <section id="profile" class="section">
       <div class="container profile">
         <div class="profile-media">
-          <img src="headshot.jpeg" alt="Headshot of Harry He">
+          <img src="assets/images/headshot.jpeg" alt="Headshot of Harry He">
           <div class="key-links" aria-label="Profile links">
             <a class="key-link" href="https://github.com/harryziyuhe" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <img src="GitHub_Invertocat_Black_Clearspace.png" alt="GitHub logo">
+              <img src="assets/images/github-invertocat-black-clearspace.png" alt="GitHub logo">
             </a>
             <a class="key-link" href="https://scholar.google.com/citations?user=fYkaOA0AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
-              <img src="google_scholar.png" alt="Google Scholar logo">
+              <img src="assets/images/google-scholar.png" alt="Google Scholar logo">
             </a>
             <a class="key-link" href="https://linkedin.com/in/harryziyuhe/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <img src="linked.png" alt="LinkedIn logo">
+              <img src="assets/images/linkedin.png" alt="LinkedIn logo">
             </a>
           </div>
         </div>
@@ -145,7 +145,7 @@ Science Research.”</a></cite> <em>Nature</em> 652(8108): 151-156.
               Abstract
             </button>
             <div class="paper-abstract" id="abstract-pricing-gubernatorial" hidden>
-              <p>This paper introduces capnet, an R package implementing contribution-capped regularization, a new penalization and constraint framework for generalized linear regression models. capnet extends elastic net by imposing feature-specific caps on coefficient contributions, enabling structured shrinkage, easy interpretability, and explicit control of feature influence. The method is motivated by applications in quantitative finance, risk management, and high-dimensional prediction tasks where no existing package provides comparable constraint functionality. We present the statistical formulation, optimization algorithm, software architecture, and empirical performance through simulation and real-world case studies.</p>
+              <p>capnet is an R package that extends elastic net regression by introducing a contribution-capped regularization framework for controlling predictor influence and improving stability in generalized linear models. Motivated by tactical asset allocation problems where single feature dominance can lead to undesirable concentration risk, capnet allows users to specify feature-specific contribution ceilings and achieves more stable predictions especially in the presence of heavy-tailed predictors. Similar applications arise in risk management, credit scoring, and epidemiology, where extreme covariate realizations can induce large predictor contributions. This paper presents the statistical formulation of contribution caps, their integration with GLMs, and the optimization algorithm used for estimation. We demonstrate the utility of capnet through simulation studies and real-world case studies in finance and risk modeling, showing that contribution-capped models can outperform classical approaches and alternative methods</p>
             </div>
           </article>
         </div>
@@ -159,18 +159,21 @@ Science Research.”</a></cite> <em>Nature</em> 652(8108): 151-156.
           <a class="project-card" href="https://github.com/harryziyuhe/capnet" target="_blank" rel="noopener noreferrer">
             <div class="project-content">
               <h3>capnet</h3>
+              <img class="project-image" src="assets/images/capnet-hex.png" alt="capnet hex logo">
               <p>Developed in collaboration with Petri Fast and Hull Tactical Asset Allocation (HTAA), <em>capnet</em> is an R package that extends the elastic net framework with customizable per-feature contribution penalties. This approach enhances model performance when predictors exhibit large variances. A version of this package is deployed in HTAA’s medium-frequency market-timing model. The package also includes walk-forward fitting and evaluation utilities for seamless integration with time-series workflows.</p>
             </div>
           </a>
           <a class="project-card" href="https://github.com/JustinMShea/ExpectedReturns" target="_blank" rel="noopener noreferrer">
             <div class="project-content">
               <h3>Expected Returns</h3>
+              <span class="project-image project-image-placeholder" aria-hidden="true"></span>
               <p>Created in collaboration with Justin Shea and Brian Peterson, <em>Expected Returns</em> is an R package for factor analysis and time-series machine learning. It provides tools for generating predictive factors and performing robust time-series cross-validation. The package can operate as a standalone toolkit or integrate smoothly with the <em>mlr3</em> ecosystem for extended modeling and benchmarking capabilities.</p>
             </div>
           </a>
           <a class="project-card" href="https://github.com/harryziyuhe/wechat_scraping" target="_blank" rel="noopener noreferrer">
             <div class="project-content">
               <h3>WeChat Official Account Scraper</h3>
+              <img class="project-image" src="assets/images/wechat.png" alt="WeChat logo">
               <p>A semi-automated data collection pipeline built to extract text and metadata from WeChat Official Account publications. The scraper supports dynamic content retrieval and structured export for text analysis applications.</p>
             </div>
           </a>
@@ -222,6 +225,6 @@ Science Research.”</a></cite> <em>Nature</em> 652(8108): 151-156.
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="assets/js/script.js"></script>
 </body>
 </html>
