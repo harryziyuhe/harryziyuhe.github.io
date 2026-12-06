@@ -3,228 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal website for a PhD candidate showcasing research, publications, teaching, and projects.">
-  <title>Harry He | PhD Candidate</title>
+  <meta name="theme-color" content="#eaf4fa">
+  <meta name="description" content="Harry Ziyu He is a PhD candidate in Data Science and Political Science at UC San Diego, working on quantitative finance, statistical learning, and political economy.">
+  <meta property="og:title" content="Harry Ziyu He | Research &amp; Software">
+  <meta property="og:description" content="Quantitative finance, statistical learning, and political economy. Research and open-source software by Harry Ziyu He.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://harryziyuhe.github.io/">
+  <meta property="og:image" content="https://harryziyuhe.github.io/assets/images/headshot.jpeg">
+  <title>Harry Ziyu He | Research &amp; Software</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
 </head>
-  <body>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-content">
-      <div>
-        <h1 class="site-title">Harry Ziyu He</h1>
-      </div>
+      <a class="wordmark" href="#profile" aria-label="Harry Ziyu He, home">Harry Ziyu He<span aria-hidden="true">.</span></a>
       <nav class="site-nav" aria-label="Primary">
-        <button class="nav-toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">+</span></button>
         <ul id="navigation">
-          <li><a href="#profile">About</a></li>
+          <li><a href="#profile" class="active" aria-current="location">About</a></li>
           <li><a href="#research">Research</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#projects">Software</a></li>
           <li><a href="#teaching">Teaching</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact">Get in touch <span aria-hidden="true">↗</span></a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <section id="profile" class="section">
-      <div class="container profile">
-        <div class="profile-media">
-          <img src="assets/images/headshot.jpeg" alt="Headshot of Harry He">
-          <div class="key-links" aria-label="Profile links">
-            <a class="key-link" href="https://github.com/harryziyuhe" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <img src="assets/images/github-invertocat-black-clearspace.png" alt="GitHub logo">
-            </a>
-            <a class="key-link" href="https://scholar.google.com/citations?user=fYkaOA0AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
-              <img src="assets/images/google-scholar.png" alt="Google Scholar logo">
-            </a>
-            <a class="key-link" href="https://linkedin.com/in/harryziyuhe/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <img src="assets/images/linkedin.png" alt="LinkedIn logo">
-            </a>
+  <main id="main">
+    <section id="profile" class="hero" aria-labelledby="intro-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="small-dot" aria-hidden="true"></span> UC San Diego</p>
+          <h1 id="intro-heading">Harry Ziyu He<span class="accent">.</span></h1>
+          <p class="hero-subtitle">Quantitative finance, statistical learning, and political economy.</p>
+          <p class="hero-description">I’m a PhD candidate in <strong>Data Science and Political Science at UC San Diego</strong>, with an M.S. in Computer Science and Engineering. I work at the intersection of quantitative finance, statistical learning, and political economy.</p>
+          <div class="hero-actions">
+            <a class="button" href="#research">Research <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="https://github.com/harryziyuhe" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="profile-text">
-          <h2>About</h2>
-          <p class="lead">
-            I am a Ph.D. candidate in Political Science at the University of California, San Diego, where my research bridges political economy and quantitative finance. My work examines how firms strategically engage in political markets, with a focus on corporate campaign contributions and their implications for both politics and financial markets.
-          </p>
-          <p>
-            Beyond my academic research, I build quantitative models and software tools that connect social science inference with financial prediction. My recent collaborations include developing R packages for regularized optimization (<em>capnet</em>) and time-series factor modeling (<em>Expected Returns</em>), both designed for research and applied investment contexts.
-          </p>
-          <div class="contact-highlight">
-            <span>CV: <a href="#">Download PDF</a></span>
-          </div>
-          <div class="profile-columns">
-            <div>
-              <h3>Research Interests</h3>
-              <ul class="profile-list">
-                <li>Money in Politics</li>
-                <li>Corporate Campaign Contributions</li>
-                <li>Quantitative Finance</li>
-                <li>Text as Data</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Education</h3>
-              <div class="edu-list">
-                <div class="edu-item">
-                  <span class="edu-icon" aria-hidden="true">🎓</span>
-                  <div>
-                    <p class="edu-degree"><strong>Ph.D Political Science</strong> · 2027 (expected)</p>
-                    <p class="edu-school">University of California, San Diego</p>
-                  </div>
-                </div>
-                <div class="edu-item">
-                  <span class="edu-icon" aria-hidden="true">🎓</span>
-                  <div>
-                    <p class="edu-degree"><strong>M.S. Computer Science &amp; Engineering</strong> · 2026</p>
-                    <p class="edu-school">University of California, San Diego</p>
-                  </div>
-                </div>
-                <div class="edu-item">
-                  <span class="edu-icon" aria-hidden="true">🎓</span>
-                  <div>
-                    <p class="edu-degree"><strong>B.S. Asian Studies</strong> · 2021</p>
-                    <p class="edu-school">Georgetown University</p>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <figure class="portrait">
+          <div class="portrait-frame"><img src="assets/images/headshot.jpeg" alt="Harry Ziyu He" width="1041" height="1045" fetchpriority="high"></div>
+        </figure>
+      </div>
+      <div class="container hero-bottom"><span>University of California, San Diego</span><div><a href="https://scholar.google.com/citations?user=fYkaOA0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><a href="https://www.linkedin.com/in/harryziyuhe" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:zih028@ucsd.edu">Email ↗</a></div></div>
+    </section>
+
+    <section class="section about-section" aria-labelledby="about-heading">
+      <div class="container section-layout">
+        <div class="section-label"><p class="eyebrow">About</p><h2 id="about-heading">Research interests<br> &amp; background</h2></div>
+        <div class="section-body">
+          <p>My work connects social science inference with applied machine learning: from studying corporate political behavior to developing tools for robust financial modeling. I’m especially interested in what we can learn from time series, alternative data, and text.</p>
+          <div class="background-grid">
+            <div><h3 class="small-heading">Research interests</h3><ul class="interest-list"><li>Quantitative finance &amp; systematic investing</li><li>Statistical learning &amp; Bayesian modeling</li><li>Time-series inference &amp; risk management</li><li>Alternative data &amp; NLP</li><li>Political economy &amp; political risk</li><li>Reproducible empirical research</li></ul></div>
+            <div><h3 class="small-heading">Education</h3><div class="education-item"><p class="education-date">Expected summer 2027</p><h4>PhD, Data Science and Political Science</h4><p>University of California, San Diego</p></div><div class="education-item"><h4>M.S., Computer Science and Engineering</h4><p>University of California, San Diego</p></div><div class="education-item"><p class="education-date">2021</p><h4>B.S., Asian Studies</h4><p>Georgetown University</p></div></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="research" class="section research-section" aria-labelledby="publications-heading" data-nav-target="research">
+    <section id="research" class="section research-section" aria-labelledby="research-heading">
       <div class="container">
-        <h2 id="publications-heading">Publications</h2>
+        <div class="section-top"><div><p class="eyebrow">Publications &amp; working papers</p><h2 id="research-heading">Selected research</h2></div><a class="text-link" href="https://scholar.google.com/citations?user=fYkaOA0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a></div>
         <div class="paper-list">
-          <article class="paper publication">
-            <p class="paper-citation">
-              Abel Brodeur, Derek Mikola, Nikolai Cook, Hary He, et al. (2026). <cite><a class="publication-link" href="https://www.nature.com/articles/s41586-026-10251-x" aria-label="Reproducibility and Robustness of Economics and Political
-Science Research">“Reproducibility and Robustness of Economics and Political
-Science Research.”</a></cite> <em>Nature</em> 652(8108): 151-156.
-            </p>
-            <button class="abstract-toggle" type="button" aria-expanded="false" aria-controls="abstract-sample-publication">
-              Abstract
-            </button>
-            <div class="paper-abstract" id="abstract-sample-publication" hidden>
-              <p>Science aspires to be cumulative. Reproducibility efforts strengthen science by testing the reliability of published findings, promoting self-correction, and informing policy-making. Computational reproductions, whereby independent researchers reproduce the results of published studies, are an essential diagnostic tool. Such efforts should have greater visibility. However, little social science reproduction and robustness has been conducted at scale. Here we reproduced original analyses and conducted robustness checks of 110 articles that were published in leading economics and political science journals with mandatory data and code sharing policies. We found that more than 85% of published claims were computationally reproducible. In robustness checks, our reanalyses showed that 72% of statistically significant estimates remain significant and in the same direction, and the median reproduced effect size is nearly the same as the originally published effect size (that is, 99% of the published effect size). Additionally, 6 independent research teams examined 12 pre-specified hypotheses about determinants of robustness. Research teams with more experience found lower levels of robustness, and robustness did not correlate with author characteristics or data availability.</p>
-            </div>
-          </article>
+          <article class="paper"><div class="paper-meta"><span class="badge">Publication</span><span>Nature · 2026</span></div><div class="paper-content"><h3><a href="https://www.nature.com/articles/s41586-026-10251-x" target="_blank" rel="noopener noreferrer">Reproducibility and Robustness of Economics and Political Science Research <span aria-hidden="true">↗</span></a></h3><p class="paper-authors">Abel Brodeur, Derek Mikola, Nikolai Cook, <strong>Harry He</strong>, et al.</p><p class="paper-detail"><em>Nature</em> 652, 151–156.</p><details><summary>Research overview</summary><p>A large-scale examination of computational reproducibility and robustness across 110 articles in leading economics and political science journals. The study explores how reliably published findings can be reproduced and how they hold up under alternative analyses.</p></details></div></article>
+          <article class="paper"><div class="paper-meta"><span class="badge">Under review</span><span>2026</span></div><div class="paper-content"><h3>capnet: Contribution-Capped Regularization for Elastic Net Models</h3><p class="paper-authors"><strong>Harry He</strong> and Petri Fast</p><p class="paper-detail">The accompanying paper for <a href="https://doi.org/10.32614/CRAN.package.capnet" target="_blank" rel="noopener noreferrer">capnet, available on CRAN ↗</a>.</p><details><summary>Research overview</summary><p>A contribution-capped regularization framework that extends elastic net models by penalizing outsized feature contributions to predictions. The approach is designed to improve model robustness when predictors have extreme values, with applications to financial modeling and risk management.</p></details></div></article>
+          <article class="paper"><div class="paper-meta"><span class="badge badge-muted">Working paper</span><span>2026</span></div><div class="paper-content"><h3>Buying Access or Buying Elections? Sectoral Partisan Alignment and Corporate PAC Contributions under Electoral Uncertainty</h3><p class="paper-authors"><strong>Harry He</strong></p></div></article>
+          <article class="paper"><div class="paper-meta"><span class="badge badge-muted">Working paper</span><span>2026</span></div><div class="paper-content"><h3>Do Markets Agree on Elections? Evidence from Option-Implied Political Beliefs</h3><p class="paper-authors"><strong>Harry He</strong></p></div></article>
         </div>
       </div>
     </section>
 
-    <section id="working-papers" class="section research-section" aria-labelledby="working-papers-heading" data-nav-target="research">
+    <section id="projects" class="section" aria-labelledby="software-heading">
       <div class="container">
-        <h2 id="working-papers-heading">Working Papers</h2>
-        <div class="paper-list">
-          <article class="paper">
-            <p class="working-paper-title">
-              <cite><a class="paper-title" href="https://drive.google.com/file/d/1YXee4E9commsc79QfyqdCUFBhBRmE7xd/view?usp=sharing" aria-label="Why Firms Give: Strategic Heterogeneity in Corporate Political Behavior">Why Firms Give: Strategic Heterogeneity in Corporate Political Behavior</a></cite>
-            </p>
-            <p class="paper-authors">Harry He</p>
-            <button class="abstract-toggle" type="button" aria-expanded="false" aria-controls="abstract-why-firms">
-              Abstract
-            </button>
-            <div class="paper-abstract" id="abstract-why-firms" hidden>
-              <p>Abstract forthcoming.</p>
-            </div>
-          </article>
-
-          <article class="paper">
-            <p class="working-paper-title">
-              <cite><a class="paper-title" href="https://drive.google.com/file/d/1KVffbqDBPFrQ_iMgGPZFyTx87GVupFhC/view?usp=sharing" aria-label="capnet: Contribution-Capped Regularization for Elastic Net Models in R">capnet: Contribution-Capped Regularization for Elastic Net Models in R</a></cite>
-            </p>
-            <p class="paper-authors">Harry He, Petri Fast</p>
-            <button class="abstract-toggle" type="button" aria-expanded="false" aria-controls="abstract-pricing-gubernatorial">
-              Abstract
-            </button>
-            <div class="paper-abstract" id="abstract-pricing-gubernatorial" hidden>
-              <p>capnet is an R package that extends elastic net regression by introducing a contribution-capped regularization framework for controlling predictor influence and improving stability in generalized linear models. Motivated by tactical asset allocation problems where single feature dominance can lead to undesirable concentration risk, capnet allows users to specify feature-specific contribution ceilings and achieves more stable predictions especially in the presence of heavy-tailed predictors. Similar applications arise in risk management, credit scoring, and epidemiology, where extreme covariate realizations can induce large predictor contributions. This paper presents the statistical formulation of contribution caps, their integration with GLMs, and the optimization algorithm used for estimation. We demonstrate the utility of capnet through simulation studies and real-world case studies in finance and risk modeling, showing that contribution-capped models can outperform classical approaches and alternative methods</p>
-            </div>
-          </article>
+        <div class="section-top"><div><p class="eyebrow">Selected projects</p><h2 id="software-heading">Open-source software</h2></div><a class="text-link" href="https://github.com/harryziyuhe?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a></div>
+        <div class="projects-grid">
+          <article class="project-card featured-project"><div class="project-card-top"><span class="project-type">R package</span><a class="badge" href="https://doi.org/10.32614/CRAN.package.capnet" target="_blank" rel="noopener noreferrer">Published on CRAN ↗</a></div><div class="featured-title"><h3>capnet</h3><img src="assets/images/capnet-hex.png" alt="capnet package logo" width="88" height="100" loading="lazy"></div><p>Contribution-capped elastic net regularization. Control how much individual features influence a prediction, with GLM support, cross-validation, and walk-forward evaluation.</p><p class="project-note">Developed with Petri Fast. Accompanying paper under review.</p><div class="project-links"><a href="https://doi.org/10.32614/CRAN.package.capnet" target="_blank" rel="noopener noreferrer">CRAN <span aria-hidden="true">↗</span></a><a href="https://github.com/harryziyuhe/capnet" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><div class="project-card-top"><span class="project-type">Python library</span><span class="badge badge-muted">Available on PyPI</span></div><div class="project-symbol" aria-hidden="true">{ }</div><h3>CongressLib</h3><p>A Python client for the Congress.gov API. Access bills, amendments, committees, and legislative records for empirical research and data analysis.</p><div class="project-links"><a href="https://pypi.org/project/CongressLib/" target="_blank" rel="noopener noreferrer">PyPI <span aria-hidden="true">↗</span></a><a href="https://github.com/harryziyuhe/CongressLib" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><div class="project-card-top"><span class="project-type">R package</span><span class="project-role">Contributor</span></div><div class="project-symbol" aria-hidden="true">E[r]</div><h3>Expected Returns</h3><p>Tools for financial time-series analysis, forecasting, and predictive modeling. Contributing to open-source research on investment returns and portfolio diversification.</p><div class="project-links"><a href="https://github.com/JustinMShea/ExpectedReturns" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card"><div class="project-card-top"><span class="project-type">Data collection</span><span class="project-role">Archived</span></div><div class="project-symbol" aria-hidden="true">文</div><h3>WeChat Scraping</h3><p>A semi-automated pipeline for collecting and processing WeChat official account posts, built for large-scale text analysis and alternative data research.</p><div class="project-links"><a href="https://github.com/harryziyuhe/wechat_scraping" target="_blank" rel="noopener noreferrer">View archive <span aria-hidden="true">↗</span></a></div></article>
         </div>
+        <div class="toolkit"><h3 class="small-heading">My toolkit</h3><p>Python <span>·</span> R <span>·</span> NumPy <span>·</span> pandas <span>·</span> Polars <span>·</span> SciPy <span>·</span> scikit-learn <span>·</span> PyTorch <span>·</span> Git <span>·</span> Linux</p></div>
       </div>
     </section>
 
-    <section id="projects" class="section">
-      <div class="container">
-        <h2>Projects</h2>
-        <div class="projects-list">
-          <a class="project-card" href="https://github.com/harryziyuhe/capnet" target="_blank" rel="noopener noreferrer">
-            <div class="project-content">
-              <h3>capnet</h3>
-              <img class="project-image" src="assets/images/capnet-hex.png" alt="capnet hex logo">
-              <p>Developed in collaboration with Petri Fast and Hull Tactical Asset Allocation (HTAA), <em>capnet</em> is an R package that extends the elastic net framework with customizable per-feature contribution penalties. This approach enhances model performance when predictors exhibit large variances. A version of this package is deployed in HTAA’s medium-frequency market-timing model. The package also includes walk-forward fitting and evaluation utilities for seamless integration with time-series workflows.</p>
-            </div>
-          </a>
-          <a class="project-card" href="https://github.com/JustinMShea/ExpectedReturns" target="_blank" rel="noopener noreferrer">
-            <div class="project-content">
-              <h3>Expected Returns</h3>
-              <span class="project-image project-image-placeholder" aria-hidden="true"></span>
-              <p>Created in collaboration with Justin Shea and Brian Peterson, <em>Expected Returns</em> is an R package for factor analysis and time-series machine learning. It provides tools for generating predictive factors and performing robust time-series cross-validation. The package can operate as a standalone toolkit or integrate smoothly with the <em>mlr3</em> ecosystem for extended modeling and benchmarking capabilities.</p>
-            </div>
-          </a>
-          <a class="project-card" href="https://github.com/harryziyuhe/wechat_scraping" target="_blank" rel="noopener noreferrer">
-            <div class="project-content">
-              <h3>WeChat Official Account Scraper</h3>
-              <img class="project-image" src="assets/images/wechat.png" alt="WeChat logo">
-              <p>A semi-automated data collection pipeline built to extract text and metadata from WeChat Official Account publications. The scraper supports dynamic content retrieval and structured export for text analysis applications.</p>
-            </div>
-          </a>
-        </div>
-      </div>
+    <section id="teaching" class="section teaching-section" aria-labelledby="teaching-heading">
+      <div class="container section-layout"><div class="section-label"><p class="eyebrow">UC San Diego</p><h2 id="teaching-heading">Teaching</h2><p>Supporting students in social science, data, and computational methods at UC San Diego.</p></div><div class="teaching-list"><article><span class="teaching-role">Teaching assistant</span><h3>Machine Learning for Social Science</h3><p>Undergraduate and graduate coursework in applied machine learning. Supported 50+ students through coding assessments and projects.</p></article><article><span class="teaching-role">Teaching assistant</span><h3>Text as Data</h3><p>Upper-level undergraduate course in text analysis theories and applications.</p></article><article><span class="teaching-role">Teaching assistant</span><h3>Introduction to Comparative Politics</h3><p>Led weekly discussion sections and office hours for undergraduate students.</p></article></div></div>
     </section>
 
-    <section id="teaching" class="section">
-      <div class="container">
-        <h2>Teaching</h2>
-        <div class="teaching-list">
-          <article>
-            <div class="teaching-content">
-              <h3>Introduction to Comparative Politics (Teaching Assistant)</h3>
-              <p>Lower-level undergraduate course. Led weekly discussion sections and office hours.</p>
-            </div>
-          </article>
-          <article>
-            <div class="teaching-content">
-              <h3>Text as Data (Teaching Assistant)</h3>
-              <p>Upper-level undergraduate course covering text analysis theories and applications.</p>
-            </div>
-          </article>
-          <article>
-            <div class="teaching-content">
-              <h3>Machine Learning for Social Science (Teaching Assistant)</h3>
-              <p>Upper-level undergraduate and graduate course covering applied machine learning techniques for solving social science problems. Supported 50+ students with weekly coding assessments and projects.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container contact">
-        <h2>Contact</h2>
-        <p>
-          Department of Political Science<br>
-          University of California, San Diego<br>
-          La Jolla, CA 92093
-        </p>
-      </div>
-    </section>
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading"><div class="container contact-layout"><div><p class="eyebrow">Contact</p><h2 id="contact-heading">Get in touch</h2><p>For research inquiries, collaborations, or questions about my software, please reach out by email.</p><a class="contact-email" href="mailto:zih028@ucsd.edu">zih028@ucsd.edu <span aria-hidden="true">↗</span></a></div><div class="contact-aside"><p>Department of Political Science<br>University of California, San Diego<br>La Jolla, CA 92093</p><div class="contact-socials"><a href="https://github.com/harryziyuhe" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/harryziyuhe" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://scholar.google.com/citations?user=fYkaOA0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a></div></div></div></section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>© <span data-js="year"></span> Harry He</p>
-    </div>
-  </footer>
-
-  <script src="assets/js/script.js"></script>
+  <footer class="site-footer"><div class="container footer-content"><p>© <span data-js="year">2026</span> Harry Ziyu He</p><a href="#profile">Back to top <span aria-hidden="true">↑</span></a></div></footer>
 </body>
 </html>
